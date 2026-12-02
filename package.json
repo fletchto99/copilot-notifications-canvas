@@ -29,7 +29,7 @@
   "devDependencies": {
     "@axe-core/playwright": "4.14.0",
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.65.0",
+    "@playwright/test": "1.65.1",
     "@primer/octicons": "19.42.0",
     "esbuild": "0.28.2",
     "eslint": "10.14.0",
